@@ -9,6 +9,9 @@ export default function MainLayout({
       <div className="max-w-7xl m-auto">
         <nav>
           <Navbar></Navbar>
+        </nav>
+        <main  className="min-h-[calc(100vh-295px)]">{children}</main>
+      </div>
       </div>
     </div>
   );
