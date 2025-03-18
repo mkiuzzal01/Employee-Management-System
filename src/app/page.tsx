@@ -12,7 +12,7 @@ export default function MainLayout({
         </nav>
         <main  className="min-h-[calc(100vh-295px)]">{children}</main>
       </div>
-      </div>
+      <Footer></Footer>
     </div>
   );
 }
