@@ -52,7 +52,10 @@ const Navbar = () => {
           <a className="btn btn-ghost text-xl">EMS</a>
         </div>
         <div className="navbar-center hidden lg:flex">
+          <ul className="menu menu-horizontal space-x-2">{navLinks}</ul>
         </div>
+        <div className="navbar-end">
+          <Link href="/Pages/Login">Login</Link>
       </div>
     </div>
   );
