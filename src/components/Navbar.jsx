@@ -56,8 +56,10 @@ const Navbar = () => {
         </div>
         <div className="navbar-end">
           <Link href="/Pages/Login">Login</Link>
+        </div>
       </div>
     </div>
   );
 };
+
 export default Navbar;
