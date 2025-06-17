@@ -14,7 +14,14 @@ const page = () => {
 
     console.log(name, pass);
   };
-
-  return <div></div>;
+  return (
+    <div>
+      <form
+        onSubmit={handleLogin}
+        className="flex h-svh flex-col items-center justify-center max-w-md mx-auto p-5"
+      >
+      </form>
+    </div>
+  );
 };
 export default page;
