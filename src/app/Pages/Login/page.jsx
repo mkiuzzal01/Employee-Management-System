@@ -53,7 +53,16 @@ const page = () => {
           </label>
           <span
             onClick={() => setShow(!show)}
+            className="absolute right-0 top-1/2 transform -translate-y-1/2 px-2 py-1 rounded-full"
+          >
+            {show ? (
+              <IoEyeOutline></IoEyeOutline>
+            ) : (
+              <IoEyeOffOutline></IoEyeOffOutline>
+            )}
+          </span>
         </div>
+        <div className="relative z-0 w-full mb-5">
       </form>
     </div>
   );
