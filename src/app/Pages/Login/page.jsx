@@ -63,8 +63,11 @@ const page = () => {
           </span>
         </div>
         <div className="relative z-0 w-full mb-5">
+          <button className="btn w-full">Login</button>
+        </div>
       </form>
     </div>
   );
 };
+
 export default page;
